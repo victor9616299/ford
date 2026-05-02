@@ -14,7 +14,7 @@ const form = document.getElementById("formAvaliacao");
 form.addEventListener("submit", function(){
 
 setTimeout(() => {
-alert("Obrigado pela sua avaliação!😊");
+alert("Obrigado pela avaliação!😊");
 form.reset();
 }, 500);
 
