@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria de Fotos da Ford</title>
+    <meta name="description" content="Veja imagens dos principais carros da Ford, incluindo Mustang e clássicos.">
+    <meta property="og:title" content="Galeria da Ford">
+    <meta property="og:description" content="Fotos dos carros mais icônicos da Ford.">
+    <link rel="icon" href="IMG/emblema.ico" type="image/png">
+    <link rel="apple-touch-icon" href="IMG/emblema.ico">
+    <link rel="stylesheet" href="CSS/estilo3.css">
+    <link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
+</head> 
+<body>
+    <button onclick="mudarTema()" id="tema">🌙</button>
+
+    <div class="Titulo">
+        <h1>Ford Motor Company</h1>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Ford-Motor-Company-Logo.png" alt="Logo Ford" class="logo">
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Menu Inicial</a></li>
+            <li><a href="historia.html">História</a></li>
+            <li><a href="fordnobr.html">Ford no Brasil</a></li>
+            <li><a href="classicos.html">Mais Vendidos</a></li>
+            <li><a href="primeiro.html">Primeiro Lançamento</a></li>
+            <li><a href="ultimo.html">Último Lançamento</a></li>
+        </ul>
+    </nav>
+
+    <section id="galeria">
+        <h2>Galeria de Carros</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzFQvsE3JuAlN8iw48ig3FQ7Sb3MwcZzEBRw&s" alt="Ford Mustang">
+                <h3>Ford Mustang</h3>
+                <p>Ícone esportivo da Ford.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://live.dealer-asset.co/images/br1001/news/ford-brasil-noticia-lancamento-ranger-raptor-241123.jpg?s=1024" alt="Ford Ranger">
+                <h3>Ford Ranger</h3>
+                <p>Força e versatilidade.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVzQAKNjAzFmmtZlAIQuV98ty2x6daJnZsgQ&s" alt="Ford GT">
+                <h3>Ford GT</h3>
+                <p>Superesportivo de alta performance.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://cdn.autopapo.com.br/box/uploads/2018/07/09145536/new-fiesta-ecoboost-style_exterior-1-732x488.jpg" alt="Ford Fiesta">
+                <h3>Ford Fiesta</h3>
+                <p>Compacto e econômico.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://i0.statig.com.br/bancodeimagens/imgalta/b0/43/o0/b043o07gq3iw6imrknfh0qupe.jpg" alt="Ford Focus">
+                <h3>Ford Focus</h3>
+                <p>Conforto e tecnologia.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://image1.mobiauto.com.br/images/api/images/v1.0/436100208/transform/fl_progressive,f_webp,q_100,w_1200" alt="Ford Bronco">
+                <h3>Ford Bronco</h3>
+                <p>Aventura off-road.</p>
+            </div>
+
+            </div>
+        </section>
+    <div class="icone-avaliacao" onclick="abrirAvaliacao()">★</div>
+    <div class="avaliacao" id="boxAvaliacao">
+        <h3>Avaliação</h3>
+
+        <form id="formAvaliacao" action="https://formsubmit.co/victor.9616299@aluno.mg.gov.br" method="POST">
+
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_subject" value="Nova avaliação do Mustang">
+
+            <div class="estrelas">
+            <input type="radio" id="estrela5" name="estrela" value="5">
+            <label for="estrela5">★</label>
+
+            <input type="radio" id="estrela4" name="estrela" value="4">
+            <label for="estrela4">★</label>
+
+            <input type="radio" id="estrela3" name="estrela" value="3">
+            <label for="estrela3">★</label>
+
+            <input type="radio" id="estrela2" name="estrela" value="2">
+            <label for="estrela2">★</label>
+
+            <input type="radio" id="estrela1" name="estrela" value="1">
+            <label for="estrela1">★</label>
+            </div>
+
+            <br><br>
+
+            <textarea name="opiniao" placeholder="Digite sua opinião..."></textarea>
+
+            <button type="submit">Enviar</button>
+
+        </form>
+    </div>
+   <footer>
+    <p>©2026 Victor Hugo | Desenvolvido para fins recreativos</p>
+    </footer>
+
+    <script src="JS/tema.js"></script>
+</body>
+</html>

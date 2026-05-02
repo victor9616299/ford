@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head> 
+    <meta charset="UTF-8">
+    <title>Ford no Brasil | Presença e História</title>
+    <meta name="description" content="Veja a história da Ford no Brasil e sua importância no mercado automotivo.">
+    <meta property="og:title" content="Ford no Brasil">
+    <meta property="og:description" content="Conheça a trajetória da Ford no Brasil.">
+    <link rel="icon" href="IMG/emblema.ico" type="image/png">
+    <link rel="apple-touch-icon" href="IMG/emblema.ico">
+    <link rel="stylesheet" href="CSS/estilo3.css">
+    <link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
+</head> 
+<body>
+    <button onclick="mudarTema()" id="tema">🌙</button>
+    <div class="Titulo">
+        <h1>Ford Motor Company</h1>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Ford-Motor-Company-Logo.png" class="logo">
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Menu Inicial</a></li>
+            <li><a href="historia.html">História</a></li>
+            <li><a href="classicos.html">Mais Vendidos</a></li>
+            <li><a href="primeiro.html">Primeiro Lançamento</a></li>
+            <li><a href="ultimo.html">Último Lançamento</a></li>
+            <li><a href="galeria.html">Galeria de Fotos</a></li>
+        </ul>
+    </nav>
+
+     <section id="fordnobr">
+
+        <h2>Ford no Brasil</h2>
+
+            <p> A Ford do Brasil, fundada em 1919 como a primeira montadora a se instalar no país, encerrou sua produção nacional após mais de um século de história.</p>
+
+            <p>Iniciou com a importação e montagem do Modelo T em São Paulo, evoluindo de armazéns no centro para linhas de montagem especializadas.</p>
+            
+            <p>A reestruturação levou ao fechamento da planta de São Bernardo do Campo (2019) e das demais unidades brasileiras em 2021, descontinuando modelos como o EcoSport e o Troller T4.</p>
+
+            <p>A decisão foi motivada pela capacidade ociosa e sucessivos prejuízos no Brasil. Atualmente, a empresa atua apenas como importadora, trazendo modelos de seu portfólio global, como o Territory. </p>
+       
+    </section>
+    <div class="icone-avaliacao" onclick="abrirAvaliacao()">★</div>
+    <div class="avaliacao" id="boxAvaliacao">
+        <h3>Avaliação</h3>
+
+        <form id="formAvaliacao" action="https://formsubmit.co/victor.9616299@aluno.mg.gov.br" method="POST">
+
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_subject" value="Nova avaliação do Mustang">
+
+            <div class="estrelas">
+            <input type="radio" id="estrela5" name="estrela" value="5">
+            <label for="estrela5">★</label>
+
+            <input type="radio" id="estrela4" name="estrela" value="4">
+            <label for="estrela4">★</label>
+
+            <input type="radio" id="estrela3" name="estrela" value="3">
+            <label for="estrela3">★</label>
+
+            <input type="radio" id="estrela2" name="estrela" value="2">
+            <label for="estrela2">★</label>
+
+            <input type="radio" id="estrela1" name="estrela" value="1">
+            <label for="estrela1">★</label>
+            </div>
+
+            <br><br>
+
+            <textarea placeholder="Digite sua opinião..."></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+   <footer>
+    <p>©2026 Victor Hugo | Desenvolvido para fins recreativos</p>
+    </footer>
+
+    <script src="JS/tema.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8"> 
+    <title>Primeiro Lançamento da Ford</title>
+    <meta name="description" content="Descubra qual foi o primeiro carro lançado pela Ford e sua importância.">
+    <meta property="og:title" content="Primeiro carro da Ford">
+    <meta property="og:description" content="O início da história da Ford.">
+    <link rel="stylesheet" href="CSS/estilo3.css">
+    <link rel="icon" href="IMG/emblema.ico" type="image/png">
+    <link rel="apple-touch-icon" href="IMG/emblema.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
+</head> 
+<body>
+    <button onclick="mudarTema()" id="tema">🌙</button>
+    <div class="Titulo">
+        <h1>Ford Motor Company</h1>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Ford-Motor-Company-Logo.png" class="logo">
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Menu Inicial</a></li>
+            <li><a href="historia.html">História</a></li>
+            <li><a href="fordnobr.html">Ford no Brasil</a></li>
+            <li><a href="classicos.html">Mais Vendidos</a></li>
+            <li><a href="ultimo.html">Último Lançamento</a></li>
+            <li><a href="galeria.html">Galeria de Fotos</a></li>
+        </ul>
+    </nav>
+
+     <section id="primeiro">
+        <h2>Primeiro Lançamento: Ford Model T</h2>
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/1925_Ford_Model_T_touring.jpg/960px-1925_Ford_Model_T_touring.jpg" alt="Ford Model T" class="carro">
+
+        <p>O Ford Model T foi lançado em 1908 e é considerado um dos carros mais importantes da história. Ele foi o primeiro automóvel produzido em larga escala utilizando a linha de montagem criada por Henry Ford. Isso permitiu que o carro fosse fabricado rapidamente e com menor custo.
+        </p>
+
+        <p>O Model T era conhecido por sua durabilidade, simplicidade e facilidade de manutenção. Ele podia ser usado em diferentes tipos de terreno e era ideal para o uso diário. Seu preço acessível permitiu que muitas famílias comprassem seu primeiro automóvel.
+        </p>
+
+        <p>Esse veículo transformou a forma como as pessoas se locomoviam e ajudou a impulsionar o crescimento das cidades e das estradas. O Model T foi produzido por muitos anos e vendeu milhões de unidades, tornando-se um marco na história da Ford.
+        </p>
+    </section>
+
+    <div class="icone-avaliacao" onclick="abrirAvaliacao()">★</div>
+    <div class="avaliacao" id="boxAvaliacao">
+      <h3>Avaliação</h3>
+
+    <form id="formAvaliacao" action="https://formsubmit.co/victor.9616299@aluno.mg.gov.br" method="POST">
+
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_subject" value="Nova avaliação do Mustang">
+
+      <div class="estrelas">
+      <input type="radio" id="estrela5" name="estrela" value="5">
+      <label for="estrela5">★</label>
+
+      <input type="radio" id="estrela4" name="estrela" value="4">
+      <label for="estrela4">★</label>
+
+      <input type="radio" id="estrela3" name="estrela" value="3">
+      <label for="estrela3">★</label>
+
+      <input type="radio" id="estrela2" name="estrela" value="2">
+      <label for="estrela2">★</label>
+
+      <input type="radio" id="estrela1" name="estrela" value="1">
+      <label for="estrela1">★</label>
+      </div>
+
+      <br><br>
+
+      <textarea name="opiniao" placeholder="Digite sua opinião..."></textarea>
+
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+   <footer>
+    <p>©2026 Victor Hugo | Desenvolvido para fins recreativos</p>
+    </footer>
+  <script src="JS/tema.js"></script>
+</body>
+</html>

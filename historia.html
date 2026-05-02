@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br"> 
+<head>
+    <meta charset="UTF-8">
+    <title>História da Ford | Origem da Marca</title>
+    <meta name="description" content="Conheça a história da Ford Motor Company desde sua fundação até hoje.">
+    <meta property="og:title" content="História da Ford">
+    <meta property="og:description" content="Descubra como a Ford revolucionou a indústria automobilística.">
+    <link rel="icon" href="IMG/emblema.ico" type="image/png">
+    <link rel="apple-touch-icon" href="IMG/emblema.ico">
+    <link rel="stylesheet" href="CSS/estilo3.css">
+    <link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
+</head> 
+<body> 
+    <button onclick="mudarTema()" id="tema">🌙</button>
+    <div class="Titulo">
+        <h1>Ford Motor Company</h1>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Ford-Motor-Company-Logo.png" class="logo">
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Menu Inicial</a></li>
+            <li><a href="fordnobr.html">Ford no Brasil</a></li>
+            <li><a href="classicos.html">Mais Vendidos</a></li>
+            <li><a href="primeiro.html">Primeiro Lançamento</a></li>
+            <li><a href="ultimo.html">Último Lançamento</a></li>
+            <li><a href="galeria.html">Galeria de Fotos</a></li>
+        </ul>
+    </nav>
+
+   <section id="historia">
+        <h2>História</h2>
+
+        <p>A Ford Motor Company foi fundada em 16 de junho de 1903 por Henry Ford, nos Estados Unidos. Desde sua criação, a empresa teve como objetivo produzir automóveis confiáveis e acessíveis para a população. Naquela época, os carros eram considerados produtos de luxo, disponíveis apenas para pessoas ricas.
+        </p>
+
+        <p>Henry Ford revolucionou a indústria automobilística ao introduzir a linha de montagem em 1913. Esse método permitiu que os carros fossem produzidos de forma muito mais rápida e eficiente, reduzindo significativamente os custos de fabricação. Isso tornou possível vender veículos por preços mais baixos, permitindo que mais pessoas pudessem comprar seu próprio automóvel.
+        </p>
+
+        <p>Ao longo das décadas, a Ford expandiu suas operações para diversos países e se tornou uma das maiores montadoras do mundo. A empresa produziu veículos icônicos, como o Mustang, a F-150 e o Model T, que marcaram a história da indústria automotiva.
+        </p>
+
+        <p>Atualmente, a Ford continua investindo em tecnologia e inovação, com foco em veículos elétricos, segurança, conectividade e sustentabilidade. A empresa permanece como uma das marcas mais importantes e influentes do setor automobilístico mundial.
+        </p>
+    </section>
+
+    <div class="icone-avaliacao" onclick="abrirAvaliacao()">★</div>
+    <div class="avaliacao" id="boxAvaliacao">
+        <h3>Avaliação</h3>
+
+        <form id="formAvaliacao" action="https://formsubmit.co/victor.9616299@aluno.mg.gov.br" method="POST">
+
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_subject" value="Nova avaliação do Mustang">
+
+            <div class="estrelas">
+            <input type="radio" id="estrela5" name="estrela" value="5">
+            <label for="estrela5">★</label>
+
+            <input type="radio" id="estrela4" name="estrela" value="4">
+            <label for="estrela4">★</label>
+
+            <input type="radio" id="estrela3" name="estrela" value="3">
+            <label for="estrela3">★</label>
+
+            <input type="radio" id="estrela2" name="estrela" value="2">
+            <label for="estrela2">★</label>
+
+            <input type="radio" id="estrela1" name="estrela" value="1">
+            <label for="estrela1">★</label>
+            </div>
+
+            <br><br>
+
+            <textarea name="opiniao" placeholder="Digite sua opinião..."></textarea>
+
+            <button type="submit">Enviar</button>
+
+        </form>
+    </div>
+
+   <footer>
+    <p>©2026 Victor Hugo | Desenvolvido para fins recreativos</p>
+    </footer>
+
+    <script src="JS/tema.js"></script>
+</body>
+</html>

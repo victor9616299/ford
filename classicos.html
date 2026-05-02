@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br"> 
+<head>
+    <meta charset="UTF-8">
+    <title>Carros Mais Vendidos da Ford</title>
+    <meta name="description" content="Conheça os carros mais vendidos da Ford ao longo da história.">
+    <meta property="og:title" content="Carros Clássicos da Ford">
+    <meta property="og:description" content="Os modelos mais famosos e vendidos da Ford.">
+    <link rel="icon" href="IMG/emblema.ico" type="image/png">
+    <link rel="apple-touch-icon" href="IMG/emblema.ico">
+    <link rel="stylesheet" href="CSS/estilo3.css">
+    <link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
+</head>
+<body>
+    <button onclick="mudarTema()" id="tema">🌙</button>
+    <div class="Titulo">
+        <h1>Ford Motor Company</h1>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Ford-Motor-Company-Logo.png" class="logo">
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Menu Inicial</a></li>
+            <li><a href="historia.html">História</a></li>
+            <li><a href="fordnobr.html">Ford no Brasil</a></li>
+            <li><a href="primeiro.html">Primeiro Lançamento</a></li>
+            <li><a href="ultimo.html">Último Lançamento</a></li>
+            <li><a href="galeria.html">Galeria de Fotos</a></li>
+        </ul>
+    </nav> 
+
+     <section id="classicos">
+        <h2>Top 3 Carros Mais Vendidos</h2>
+
+        <p>A Ford Motor Company, desde sua fundação em 1903, produziu alguns dos veículos mais icônicos e vendidos da história automotiva mundial. O líder absoluto em volume de vendas é a linha Ford F-Series, seguida por modelos clássicos como o Ford Fiesta e o Ford Escort.</p><br></br>
+
+        <h3>1. Ford F-Series (mais de 40 milhões)</h3>
+
+        <p>Introduzida em 1948, a linha F-Series (que inclui a F-150) é a picape mais vendida do mundo e o veículo mais vendido da Ford de todos os tempos. É o veículo mais vendido nos EUA há 43 anos consecutivos e a picape mais vendida há 48 anos. </p>
+
+        <img src="https://quatrorodas.abril.com.br/wp-content/uploads/2016/11/5658cd2852657372a13adf7fford-f-series-super-duty-2.jpeg?quality=70&strip=all" alt="Picape" class="carro"><br></br>
+
+        <h3>2. Ford Fiesta (mais de 22 milhões)</h3>
+
+        <p>O compacto foi o pilar da Ford na Europa e em mercados emergentes por quase cinco décadas. Teve sete gerações e foi o carro mais vendido do Reino Unido por 12 anos seguidos. </p>
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/Ford_Fiesta_ST-Line_%28VII%2C_Facelift%29_%E2%80%93_f_30012023.jpg" alt="Fiesta" class="carro"><br></br>
+
+        <h3>3. Ford Escort (mais de 20 milhões)</h3>
+
+        <p>Antes do Focus, o Escort era a referência mundial em carros médios/compactos. Foi um dos carros mais vendidos da história do Reino Unido, com mais de 4,1 milhões de emplacamentos apenas naquele país.</p>
+
+        <img src="https://i0.statig.com.br/bancodeimagens/0c/7w/3g/0c7w3gdtii5unhgf0v4np9vjx.jpg" alt="Escort" class="carro"><br></br>
+
+    </section>
+
+    <div class="icone-avaliacao" onclick="abrirAvaliacao()">★</div>
+    <div class="avaliacao" id="boxAvaliacao">
+        <h3>Avaliação</h3>
+
+        <form id="formAvaliacao" action="https://formsubmit.co/victor.9616299@aluno.mg.gov.br" method="POST">
+
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_subject" value="Nova avaliação do Mustang">
+
+            <div class="estrelas">
+            <input type="radio" id="estrela5" name="estrela" value="5">
+            <label for="estrela5">★</label>
+
+            <input type="radio" id="estrela4" name="estrela" value="4">
+            <label for="estrela4">★</label>
+
+            <input type="radio" id="estrela3" name="estrela" value="3">
+            <label for="estrela3">★</label>
+
+            <input type="radio" id="estrela2" name="estrela" value="2">
+            <label for="estrela2">★</label>
+
+            <input type="radio" id="estrela1" name="estrela" value="1">
+            <label for="estrela1">★</label>
+            </div>
+
+            <br><br>
+
+            <textarea placeholder="Digite sua opinião..."></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+
+   <footer>
+    <p>©2026 Victor Hugo | Desenvolvido para fins recreativos</p>
+    </footer>
+
+    <script src="JS/tema.js"></script>
+</body>
+</html>
